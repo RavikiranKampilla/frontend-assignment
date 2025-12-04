@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Frontend Assignment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- NAVBAR SECTION START -->
+  <!-- Paste navbar code here -->
+   <nav class="fixed top-0 inset-x-0 z-50 bg-white shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex h-16 items-center justify-between">
+      <!-- Brand -->
+      <a href="#" class="text-xl font-semibold text-gray-900">Pinak Idea Lab</a>
+
+      <!-- Desktop Links -->
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">Home</a>
+        <a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">About</a>
+        <a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">Services</a>
+        <a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">Case Studies</a>
+        <a href="#" class="text-gray-700 hover:text-gray-900 text-sm font-medium">Contact</a>
+
+        <a href="#" class="inline-flex items-center justify-center rounded-lg bg-[#FFB300] px-5 py-2.5 text-sm font-semibold text-gray-900 shadow-sm hover:bg-[#e6a100] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFB300]">
+          Get Started
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" aria-label="Toggle Navigation" class="md:hidden text-gray-900 focus:outline-none">
+        <svg id="menuIconOpen" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menuIconClose" xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="md:hidden hidden border-t border-gray-200 bg-white">
+    <div class="px-4 py-4 space-y-3">
+      <a href="#" class="block text-gray-700 hover:text-gray-900 text-sm font-medium">Home</a>
+      <a href="#" class="block text-gray-700 hover:text-gray-900 text-sm font-medium">About</a>
+      <a href="#" class="block text-gray-700 hover:text-gray-900 text-sm font-medium">Services</a>
+      <a href="#" class="block text-gray-700 hover:text-gray-900 text-sm font-medium">Case Studies</a>
+      <a href="#" class="block text-gray-700 hover:text-gray-900 text-sm font-medium">Contact</a>
+
+      <a href="#" class="inline-flex w-full items-center justify-center rounded-lg bg-[#FFB300] px-5 py-2.5 text-sm font-semibold text-gray-900 shadow-sm hover:bg-[#e6a100] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFB300]">
+        Get Started
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('mobileMenuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const openIcon = document.getElementById('menuIconOpen');
+    const closeIcon = document.getElementById('menuIconClose');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      openIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+  </script>
+</nav>
+  <!-- NAVBAR SECTION END -->
+
+
+  <!-- HERO SECTION START -->
+  <!-- Paste hero code here -->
+   <header class="relative bg-gradient-to-b from-slate-50 via-white to-slate-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="pt-28 pb-16 sm:pt-32 sm:pb-20 lg:pt-36 lg:pb-24 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <!-- Left: Text content -->
+      <div class="space-y-6">
+        <div class="inline-flex items-center rounded-full bg-white/80 px-3 py-1 text-xs font-medium text-gray-700 shadow-sm ring-1 ring-gray-200">
+          <span class="mr-2 inline-block h-2 w-2 rounded-full bg-[#FFB300]"></span>
+          AI-Powered Frontend Development
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-gray-900">
+          Build Frontends Faster with <span class="text-[#FFB300]">AI-Assisted Design</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-gray-600 leading-relaxed">
+          Pinak Idea Lab helps product teams generate reusable, high-quality UI sections in seconds. Combine your design system with AI-assisted code to ship pixel-perfect, responsive frontends—without sacrificing control.
+        </p>
+
+        <div class="space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+            <a href="#"
+               class="inline-flex items-center justify-center rounded-lg bg-[#FFB300] px-5 py-2.5 text-sm font-semibold text-gray-900 shadow-sm hover:bg-[#e6a100] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFB300]">
+              Request a Demo
+            </a>
+            <a href="#"
+               class="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-900 hover:bg-gray-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-400">
+              View Components
+            </a>
+          </div>
+
+          <div class="space-y-2">
+            <p class="text-sm font-medium text-gray-500">
+              Trusted by modern product teams
+            </p>
+            <div class="flex flex-wrap items-center gap-2 text-xs text-gray-500">
+              <span class="inline-flex items-center rounded-full bg-white px-3 py-1 shadow-sm ring-1 ring-gray-200">
+                <span class="mr-2 text-[10px]">⚡</span> Design Systems at Scale
+              </span>
+              <span class="inline-flex items-center rounded-full bg-white px-3 py-1 shadow-sm ring-1 ring-gray-200">
+                <span class="mr-2 text-[10px]">💻</span> React & Tailwind Teams
+              </span>
+              <span class="inline-flex items-center rounded-full bg-white px-3 py-1 shadow-sm ring-1 ring-gray-200">
+                <span class="mr-2 text-[10px]">🚀</span> High-Growth Startups
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Code editor / UI preview mockup -->
+      <div class="lg:pl-6">
+        <div class="relative">
+          <div class="absolute -inset-x-6 -inset-y-6 bg-gradient-to-tr from-[#FFB300]/10 via-white to-slate-200 blur-2xl opacity-60"></div>
+          <div class="relative rounded-2xl bg-white shadow-lg ring-1 ring-gray-200 overflow-hidden">
+            <!-- Mock editor header -->
+            <div class="flex items-center justify-between px-4 py-3 border-b border-gray-100 bg-slate-50">
+              <div class="flex items-center space-x-1.5">
+                <span class="h-2.5 w-2.5 rounded-full bg-red-400"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-yellow-300"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+              </div>
+              <div class="flex items-center space-x-2 text-[11px] font-medium text-gray-500">
+                <span class="px-2 py-0.5 rounded-full bg-white border border-gray-200">hero.jsx</span>
+                <span class="hidden sm:inline px-2 py-0.5 rounded-full bg-gray-900 text-gray-100">Tailwind</span>
+              </div>
+            </div>
+
+            <!-- Mock editor body -->
+            <div class="grid grid-cols-1 md:grid-cols-2 border-t border-gray-100">
+              <!-- Code side -->
+              <div class="hidden md:block border-r border-gray-100 bg-slate-900 text-[11px] leading-relaxed text-slate-100">
+                <div class="px-4 py-3 flex items-center justify-between border-b border-slate-800">
+                  <span class="text-xs text-slate-300">AI-generated hero.tsx</span>
+                  <span class="rounded-full bg-[#FFB300] px-2 py-0.5 text-[10px] font-semibold text-gray-900">AI</span>
+                </div>
+                <pre class="px-4 py-3 overflow-auto">
+<span class="text-slate-500">// Responsive hero section</span>
+<span class="text-indigo-300">export default</span> <span class="text-emerald-300">function</span> <span class="text-sky-300">Hero</span>() {`
+`}  <span class="text-emerald-300">return</span> (
+    &lt;section className="<span class="text-amber-300">bg-gradient-to-b from-slate-50</span>"&gt;
+      &lt;div className="max-w-7xl mx-auto px-4"&gt;
+        &lt;h1 className="text-4xl font-bold"&gt;
+          Build Frontends Faster
+        &lt;/h1&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  );
+}
+                </pre>
+              </div>
+
+              <!-- UI preview side -->
+              <div class="p-4 sm:p-5 bg-slate-50">
+                <div class="mb-3 flex items-center justify-between">
+                  <p class="text-xs font-medium text-gray-500">Live preview</p>
+                  <span class="inline-flex items-center rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-medium text-emerald-700 ring-1 ring-emerald-100">
+                    <span class="mr-1 h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+                    Ready to ship
+                  </span>
+                </div>
+                <div class="rounded-xl bg-white shadow-sm ring-1 ring-gray-100 p-4 space-y-3">
+                  <div class="inline-flex items-center rounded-full bg-amber-50 px-2.5 py-1 text-[11px] font-medium text-amber-800">
+                    <span class="mr-1.5 text-[12px]">✨</span> AI-Assisted Layout
+                  </div>
+                  <div class="space-y-2">
+                    <div class="h-2 w-16 rounded-full bg-gray-200"></div>
+                    <div class="h-4 w-3/4 rounded-full bg-gray-900"></div>
+                    <div class="h-3 w-11/12 rounded-full bg-gray-200"></div>
+                    <div class="h-3 w-2/3 rounded-full bg-gray-200"></div>
+                  </div>
+                  <div class="flex flex-wrap gap-2 pt-1">
+                    <div class="h-8 w-28 rounded-lg bg-[#FFB300]"></div>
+                    <div class="h-8 w-28 rounded-lg border border-gray-200 bg-white"></div>
+                  </div>
+                  <div class="pt-2 border-t border-dashed border-gray-200 flex items-center justify-between">
+                    <span class="text-[11px] text-gray-500">Responsive · Accessible · Reusable</span>
+                    <span class="h-6 w-12 rounded-full bg-slate-100 flex items-center justify-center text-[10px] text-gray-500">
+                      <span class="mr-1.5 h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                      Synced
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+  <!-- HERO SECTION END -->
+
+  <!-- FEATURES SECTION START -->
+  <!-- Paste features code here -->
+   <section class="bg-slate-50 py-12 sm:py-16 lg:py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900">
+        What You Can Build with AI
+      </h2>
+      <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+        Generate reusable, production-ready frontend components that keep your entire team aligned on design and code.
+      </p>
+    </div>
+
+    <div class="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+      <!-- Card 1 -->
+      <div class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-200 transition-transform duration-200 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:shadow-md">
+        <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFB300] text-lg">
+          <span aria-hidden="true">🧭</span>
+        </div>
+        <h3 class="mt-4 text-base font-semibold text-gray-900">
+          Navigation Systems
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Generate responsive navbars with brand-aligned layouts, mobile menus, and CTA placements tailored to your product.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-200 transition-transform duration-200 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:shadow-md">
+        <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFB300] text-lg">
+          <span aria-hidden="true">🎯</span>
+        </div>
+        <h3 class="mt-4 text-base font-semibold text-gray-900">
+          Hero Sections
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Craft compelling hero layouts with strong headlines, supporting copy, and clean visual hierarchy that look great on any screen.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-200 transition-transform duration-200 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:shadow-md">
+        <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFB300] text-lg">
+          <span aria-hidden="true">💳</span>
+        </div>
+        <h3 class="mt-4 text-base font-semibold text-gray-900">
+          Pricing Layouts
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Produce clear, comparable pricing tables with highlighted plans, feature checklists, and accessible call-to-actions.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-200 transition-transform duration-200 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:shadow-md">
+        <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFB300] text-lg">
+          <span aria-hidden="true">⭐</span>
+        </div>
+        <h3 class="mt-4 text-base font-semibold text-gray-900">
+          Testimonial Blocks
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Build social-proof sections with customer quotes, avatars, and logos that integrate seamlessly into your brand story.
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-200 transition-transform duration-200 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:shadow-md">
+        <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFB300] text-lg">
+          <span aria-hidden="true">✉️</span>
+        </div>
+        <h3 class="mt-4 text-base font-semibold text-gray-900">
+          Contact Forms
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Spin up accessible, validated contact forms with clear labels, helpful error states, and layouts tuned for conversion.
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-200 transition-transform duration-200 ease-out hover:-translate-y-1 hover:scale-[1.01] hover:shadow-md">
+        <div class="flex h-11 w-11 items-center justify-center rounded-full bg-[#FFB300] text-lg">
+          <span aria-hidden="true">📢</span>
+        </div>
+        <h3 class="mt-4 text-base font-semibold text-gray-900">
+          Marketing Footers
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Design rich footers with link groups, newsletter opt-ins, and legal sections that stay consistent across your entire site.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- FEATURES SECTION END -->
+
+  <!-- CONTACT SECTION START -->
+  <!-- Paste contact form code here -->
+   <section class="bg-slate-50 py-12 sm:py-16 lg:py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl">
+      <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900">
+        Tell Us About Your Next Frontend
+      </h2>
+      <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+        Share what you want to build with AI and we’ll explore how Pinak Idea Lab can help your team ship better interfaces—faster.
+      </p>
+    </div>
+
+    <div class="mt-10 lg:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+      <!-- Left: Text & bullet points -->
+      <div class="space-y-5">
+        <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+          Collaborate with Pinak Idea Lab to turn your ideas into production-ready UI. We’ll help you align design, code,
+          and AI-powered workflows so your team can focus on what matters most: the product.
+        </p>
+        <ul class="space-y-3 text-sm sm:text-base text-gray-700">
+          <li class="flex items-start gap-3">
+            <span class="mt-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#FFB300]/10 text-xs text-gray-900">
+              ✓
+            </span>
+            <span>Rapid prototyping of modern, responsive layouts.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#FFB300]/10 text-xs text-gray-900">
+              ✓
+            </span>
+            <span>Reusable UI library tailored to your design system.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="mt-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#FFB300]/10 text-xs text-gray-900">
+              ✓
+            </span>
+            <span>AI-assisted workflows to keep design and code in sync.</span>
+          </li>
+        </ul>
+        <p class="text-xs sm:text-sm text-gray-500">
+          Whether you’re shaping a new product or evolving an existing one, we’ll help you build frontends that scale with your team.
+        </p>
+      </div>
+
+      <!-- Right: Form card -->
+      <div class="rounded-xl bg-white shadow-md ring-1 ring-gray-100 p-6 sm:p-8">
+        <form action="#" method="POST" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Full Name -->
+            <div class="sm:col-span-2">
+              <label for="full-name" class="block text-sm font-medium text-gray-700">
+                Full Name <span class="text-red-500">*</span>
+              </label>
+              <input
+                type="text"
+                id="full-name"
+                name="full_name"
+                required
+                class="mt-2 w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm text-gray-900 placeholder:text-gray-400 shadow-sm focus:border-[#FFB300] focus:outline-none focus:ring-2 focus:ring-[#FFB300]/60"
+                placeholder="Jane Doe"
+              />
+            </div>
+
+            <!-- Work Email -->
+            <div class="sm:col-span-2">
+              <label for="work-email" class="block text-sm font-medium text-gray-700">
+                Work Email <span class="text-red-500">*</span>
+              </label>
+              <input
+                type="email"
+                id="work-email"
+                name="work_email"
+                required
+                class="mt-2 w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm text-gray-900 placeholder:text-gray-400 shadow-sm focus:border-[#FFB300] focus:outline-none focus:ring-2 focus:ring-[#FFB300]/60"
+                placeholder="you@company.com"
+              />
+            </div>
+
+            <!-- Company / Organization -->
+            <div class="sm:col-span-2">
+              <label for="company" class="block text-sm font-medium text-gray-700">
+                Company / Organization
+              </label>
+              <input
+                type="text"
+                id="company"
+                name="company"
+                class="mt-2 w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm text-gray-900 placeholder:text-gray-400 shadow-sm focus:border-[#FFB300] focus:outline-none focus:ring-2 focus:ring-[#FFB300]/60"
+                placeholder="Pinak Idea Lab"
+              />
+            </div>
+
+            <!-- Project Type -->
+            <div class="sm:col-span-2">
+              <label for="project-type" class="block text-sm font-medium text-gray-700">
+                Project Type <span class="text-red-500">*</span>
+              </label>
+              <select
+                id="project-type"
+                name="project_type"
+                required
+                class="mt-2 w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm text-gray-900 shadow-sm focus:border-[#FFB300] focus:outline-none focus:ring-2 focus:ring-[#FFB300]/60"
+              >
+                <option value="">Select a project type</option>
+                <option value="marketing-website">Marketing Website</option>
+                <option value="dashboard">Dashboard</option>
+                <option value="landing-page">Landing Page</option>
+                <option value="design-system">Design System</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-700">
+              Message <span class="text-red-500">*</span>
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              rows="4"
+              class="mt-2 w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-sm text-gray-900 placeholder:text-gray-400 shadow-sm focus:border-[#FFB300] focus:outline-none focus:ring-2 focus:ring-[#FFB300]/60"
+              placeholder="Tell us what you’d like to build, your timeline, and any links or references..."
+            ></textarea>
+          </div>
+
+          <!-- Submit button -->
+          <div class="pt-1">
+            <button
+              type="submit"
+              class="inline-flex w-full sm:w-auto items-center justify-center rounded-lg bg-[#FFB300] px-5 py-2.5 text-sm font-semibold text-gray-900 shadow-sm hover:bg-[#e6a100] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FFB300]"
+            >
+              Submit Inquiry
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>       
+  <!-- CONTACT SECTION END -->
+
+  <!-- FOOTER SECTION START -->
+  <!-- Paste footer code here -->
+   <footer class="bg-white border-t border-gray-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Top area -->
+    <div class="py-10 sm:py-12 lg:py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+      <!-- Column 1: Brand -->
+      <div>
+        <div class="inline-flex items-center rounded-full bg-[#FFB300]/10 px-2.5 py-1 text-[11px] font-medium text-gray-800 mb-3">
+          <span class="mr-1.5 h-1.5 w-1.5 rounded-full bg-[#FFB300]"></span>
+          AI-powered frontends
+        </div>
+        <h3 class="text-lg font-semibold text-gray-900">
+          Pinak Idea Lab
+        </h3>
+        <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+          AI-assisted workflows to help teams design, generate, and ship
+          high-quality frontend interfaces with confidence.
+        </p>
+      </div>
+
+      <!-- Column 2: Product -->
+      <div>
+        <h4 class="text-sm font-semibold text-gray-900">
+          Product
+        </h4>
+        <ul class="mt-4 space-y-2.5 text-sm text-gray-600">
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              Overview
+            </a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              Components
+            </a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              Pricing
+            </a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              Documentation
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company -->
+      <div>
+        <h4 class="text-sm font-semibold text-gray-900">
+          Company
+        </h4>
+        <ul class="mt-4 space-y-2.5 text-sm text-gray-600">
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              About
+            </a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              Careers
+            </a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              Blog
+            </a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              Contact
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Connect -->
+      <div>
+        <h4 class="text-sm font-semibold text-gray-900">
+          Connect
+        </h4>
+        <div class="mt-4 space-y-3 text-sm text-gray-600">
+          <p>
+            <span class="text-gray-500">Email:</span>
+            <a href="mailto:hello@pinakidealab.com" class="ml-1 font-medium text-gray-800 hover:text-gray-900 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+              hello@pinakidealab.com
+            </a>
+          </p>
+          <div class="flex items-center gap-3">
+            <a href="#" aria-label="LinkedIn" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-gray-200 text-xs font-semibold text-gray-700 hover:border-[#FFB300] hover:bg-[#FFB300]/10">
+              in
+            </a>
+            <a href="#" aria-label="GitHub" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-gray-200 text-xs font-semibold text-gray-700 hover:border-[#FFB300] hover:bg-[#FFB300]/10">
+              gh
+            </a>
+            <a href="#" aria-label="X (Twitter)" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-gray-200 text-xs font-semibold text-gray-700 hover:border-[#FFB300] hover:bg-[#FFB300]/10">
+              X
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-gray-200 py-4 sm:py-5">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-gray-500">
+        <p class="text-center sm:text-left">
+          © 2025 Pinak Idea Lab. All rights reserved.
+        </p>
+        <div class="flex items-center gap-4">
+          <a href="#" class="hover:text-gray-800 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+            Privacy Policy
+          </a>
+          <a href="#" class="hover:text-gray-800 hover:underline hover:decoration-[#FFB300] hover:decoration-2 hover:underline-offset-4">
+            Terms
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+  <!-- FOOTER SECTION END -->
+
+  <!-- EXTRA SCRIPT TO MAKE NAV OPTIONS FUNCTIONAL (NO CHANGES TO EXISTING ELEMENTS) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Main sections
+      const heroSection = document.querySelector('header');          // Top / Home
+      const featuresSection = document.querySelectorAll('section')[0]; // "What You Can Build with AI"
+      const contactSection = document.querySelectorAll('section')[1];  // Contact form
+
+      const sectionMap = {
+        'Home': heroSection,
+        'About': featuresSection,
+        'Services': featuresSection,
+        'Case Studies': featuresSection,
+        'Contact': contactSection,
+        'Get Started': contactSection,
+        'Request a Demo': contactSection,
+        'View Components': featuresSection
+      };
+
+      function smoothScrollTo(target) {
+        if (!target) return;
+        const y = target.getBoundingClientRect().top + window.scrollY - 80; // offset for fixed navbar
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+
+      // Handle all nav & CTA links without changing their HTML
+      document.querySelectorAll('a').forEach(link => {
+        const label = link.textContent.trim();
+        if (sectionMap[label]) {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            smoothScrollTo(sectionMap[label]);
+          });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
